@@ -3,9 +3,9 @@ import javax.swing.JPanel;
 import java.awt.Graphics;
 import java.awt.Color;
 
-public class AsteroidsB612 extends JPanel {
+public class AsteroidB612 extends JPanel {
 	
-	public AsteroidsB612() {
+	public AsteroidB612() {
 		//Your custom initialization code here
 	}
 
@@ -32,7 +32,7 @@ public class AsteroidsB612 extends JPanel {
 		var window = new JFrame();
 		window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		window.setSize(400,400);
-		window.setContentPane(new AsteroidsB612());
+		window.setContentPane(new AsteroidB612());
 		window.setVisible(true);
 	}
 }
